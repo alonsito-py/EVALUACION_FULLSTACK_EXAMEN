@@ -1,0 +1,1 @@
+Backend GameRent. Requiere JDK 21. Ejecutar desde esta carpeta con `mvnw.cmd spring-boot:run`. Swagger: http://localhost:8080/swagger-ui.html. H2: http://localhost:8080/h2-console. Ver README.md en la raíz para instrucciones completas.

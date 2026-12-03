@@ -1,0 +1,1 @@
+Frontend GameRent con React 19 y Vite. Ejecutar `npm install` y `npm run dev`. El frontend consume la API en http://localhost:8080/api; se puede configurar VITE_API_URL en .env.

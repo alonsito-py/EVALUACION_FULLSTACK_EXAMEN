@@ -1,0 +1,9 @@
+package cl.gamerent.repository;
+
+import cl.gamerent.entity.Pago;
+import org.springframework.data.jpa.repository.JpaRepository;
+import java.util.List;
+
+public interface PagoRepository extends JpaRepository<Pago, Long> {
+    List<Pago> findByAlquiler_Id(Long alquilerId);
+}
